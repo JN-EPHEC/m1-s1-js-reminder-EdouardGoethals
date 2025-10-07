@@ -76,12 +76,42 @@ const users = [
 ```
 
 1.  **User Names:** Create a new variable `userNames` that contains an array with only the names of all users.
+   
+   const userNames = users.map(user => user.name);
+
+   
+   
+   
+   
     - _Expected result:_ `['Alice', 'Bob', 'Charlie', 'David', 'Eve']`
 2.  **Engineers:** Create a new variable `engineers` that contains an array of user objects working in the 'Engineering' specialty.
+
+
+
+
+
+
+
     - _Expected result:_ `[{ id: 2, ... }, { id: 4, ... }]`
 3.  **Average Age:** Calculate the average age of all users and store it in a variable `averageAge`.
+   
+   
+   
+   
+   
+   
+   
+   
     - _Expected result:_ `31.2`
 4.  **User Descriptions:** Create a new variable `userDescriptions` which is an array of strings describing each user.
+    
+    
+    
+    
+    
+    
+    
+    
     - _Expected format:_ `"Alice is 28 years old."`
 
 ### Exercise 2: Asynchronicity
